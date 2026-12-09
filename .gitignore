@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.apk
+*.keystore
+*.jks
+classes/
+dexout/
+gen/
