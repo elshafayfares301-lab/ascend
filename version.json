@@ -1,0 +1,8 @@
+{
+  "versionCode": 28,
+  "apk": "https://github.com/elshafayfares301-lab/ascend/releases/download/v28/ascend-28.apk",
+  "sha256": "d9d9048d55a37574033f1b1629198a1508219a8dcd44a763d49c7799985934e2",
+  "size": 428918,
+  "notesAr": "شريط الخبرة لم يعد يعرض تقدّمًا غير موجود: الرصيد السالب كان يُقرأ 91/100 فيبدو كأن نقاطًا رجعت، وصار الآن 0/100. وأُضيف في شاشة الحالة قسم «آخر حركات النقاط» يبيّن كل تغيير في الرصيد: سببه، والمهمة، والوقت.",
+  "notesEn": "The EXP ring no longer shows progress that is not there: a negative balance read as 91/100 and looked like points coming back; it now reads 0/100. The status screen also lists the last few point moves with their cause, the quest and the time."
+}
