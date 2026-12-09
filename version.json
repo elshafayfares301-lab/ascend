@@ -1,0 +1,8 @@
+{
+  "versionCode": 27,
+  "apk": "https://github.com/elshafayfares301-lab/ascend/releases/download/v27/ascend-27.apk",
+  "sha256": "f9d28e55d0c3896d7af268ca50edd0bcab1adea653a147e4364c869c866d1278",
+  "size": 428918,
+  "notesAr": "النقاط المخصومة تبقى مخصومة حتى لو حذفت المهمة: الرصيد أصبح مجموع ما كسبته ناقص مجموع العقوبات التي أُخذت، ولا تعود العقوبة أبدًا بعد خصمها. وإلغاء إنجاز مهمة يخصم مكافأتها بدلًا من رفع الرصيد.",
+  "notesEn": "A penalty stays charged after the quest is deleted: the balance is points earned minus penalties taken, and a charged penalty never comes back. Un-ticking a completed quest now takes its reward off instead of pushing the balance up to zero."
+}
